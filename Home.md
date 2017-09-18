@@ -1,4 +1,4 @@
 # Modul 133
 ## Jan Kressebuch
 --- 
-Modul 133 is a course in the swiss education system to become an informer. This module shows the construction of PHP and the building of webinterfaces with data handling.
+In the swiss informer apprenticeship you learn things in different modules. Module 133 is focusing on the creation of web applications with HTML, CSS and PHP. In this module, students learn to use the script language and work on projects in webdesign.
